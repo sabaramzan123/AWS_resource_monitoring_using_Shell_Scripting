@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+
+# Keys
+OS_project
+*.pem
+*.key
+
+# Logs
+*.log
