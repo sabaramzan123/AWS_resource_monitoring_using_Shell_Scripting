@@ -1,16 +1,17 @@
-# Terraform
+# Terraform folders and plugins
 .terraform/
 .terraform.lock.hcl
 terraform.tfstate
 terraform.tfstate.backup
 
 # Keys
-OS_project
 *.pem
-*.key
+*.pub
+OS_project
 
-# Logs
-*.log
-
+# Environment variables
 config.env
 .env
+
+# local OS files
+*.log
