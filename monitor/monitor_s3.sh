@@ -1,10 +1,11 @@
 #!/bin/bash
 
 # SNS Topic ARN
-SNS_TOPIC_ARN="arn:aws:sns:us-east-1:303713699681:monitor-alerts"
+SNS_TOPIC_ARN=""
 
 # S3 Bucket Name
 BUCKET_NAME="project-monitor-bucket-12345"
+
 
 # Threshold MB
 THRESHOLD=50

@@ -11,3 +11,6 @@ OS_project
 
 # Logs
 *.log
+
+config.env
+.env

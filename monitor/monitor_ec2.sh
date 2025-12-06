@@ -4,7 +4,7 @@
 export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 
 # SNS Topic ARN
-SNS_TOPIC_ARN="arn:aws:sns:us-east-1:303713699681:monitor-alerts"
+SNS_TOPIC_ARN=""
 
 # 60 seconds ke liye CPU high karna
 /usr/bin/yes > /dev/null &
